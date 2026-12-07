@@ -1,4 +1,3 @@
-String tools, C
 /* String Tools
  * Reads a sentence and reports its length, vowel count,
  * whether it is a palindrome (ignoring case and punctuation),
@@ -51,6 +50,7 @@ int main(void) {
     if (fgets(sentence, sizeof(sentence), stdin) == NULL) return 1;
 
     // Strip trailing newline
+    sentence[strcspn(sentence, "\n")] = '\0';
     if (strlen(sentence) == 0) {
     printf("Empty input.\n");
     return 1;
