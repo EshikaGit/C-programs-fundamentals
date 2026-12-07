@@ -4,6 +4,8 @@
 #include <stdio.h>
 #define MILES_PER_KM 0.621371
 #define LB_PER_KG    2.20462
+double c_to_f(double c) { return (c * 9.0 / 5.0) + 32.0; }
+double f_to_c(double f) { return (f - 32.0) * 5.0 / 9.0; }
 
 
 double km_to_miles(double km) { return km * MILES_PER_KM; }
